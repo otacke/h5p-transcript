@@ -232,7 +232,7 @@ export default class Transcript extends H5P.EventDispatcher {
     }
     else {
       dom.classList.add('h5p-transcript-message');
-      dom.innerHTML = Dictionary.get('l10n.noMedium');
+      dom.innerText = Dictionary.get('l10n.noMedium');
     }
 
     return {

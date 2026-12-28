@@ -36,7 +36,6 @@
     "webpack-cli": "^7.3.3"
   },
   "dependencies": {
-    "he": "^2.0.0",
     "webvtt-parser": "^2.2.0"
   },
   "browserslist": "> 0.5%, last 2 versions, Firefox ESR, not dead",
